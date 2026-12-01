@@ -3,7 +3,8 @@ const fastify = require("fastify")({
 });
 
 fastify.get("/", async () => {
-  return { message: "Docker build version 1" };
+//   return { message: "Docker build version 1" };
+return { message: "Docker build version 2" };
 });
 
 fastify.listen({
