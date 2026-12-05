@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Deployment Marathon</title>
+</head>
+<body>
+    <h1>Deployment Marathon</h1>
+    <p>This frontend is served directly by Nginx.</p>
+
+    <button onclick="checkAPI()">Check API Health</button>
+    <pre id="result"></pre>
+
+    <script>
+        async function checkAPI() {
+            const response = await fetch('/api/health');
+            const data = await response.text();
+
+            document.getElementById('result').textContent =
+                response.status + '\n' + data;
+        }
+    </script>
+</body>
+</html>
+
