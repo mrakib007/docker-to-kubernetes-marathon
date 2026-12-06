@@ -1,0 +1,4 @@
+
+certs/*.key
+.env
+/compose.yaml.bak
